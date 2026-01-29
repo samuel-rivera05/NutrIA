@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:ListBucket",
+        "dynamodb:PutItem",
+        "dynamodb:BatchWriteItem",
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+      ],
+      "Resource": [
+        "arn:aws:s3:::nutrivision-data",
+        "arn:aws:s3:::nutrivision-data/*",
+        "arn:aws:dynamodb:*:*:table/nutritional_log",
+        "arn:aws:logs:*:*:*"
+      ]
+    }
+  ]
+}
